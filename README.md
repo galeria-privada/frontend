@@ -6,7 +6,7 @@ enlace sin registrarse (ADR 0001).
 
 Parte del sistema **Galería Privada**. El repositorio sombrilla, con el
 `docker-compose` del sistema completo y toda la documentación, es
-[galeria-privada](../README.md).
+[galeria-privada][(../README.md](https://github.com/benjaminrizo/galeria-privada)).
 
 ## Requisitos
 
